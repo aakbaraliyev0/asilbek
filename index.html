@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bulma -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+
+    <title>Travel</title>
+
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+        }
+
+        .hero-travel {
+            min-height: 100vh;
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+                url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=90")
+                center / cover no-repeat;
+        }
+
+        .travel-logo {
+            font-family: cursive;
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: white !important;
+        }
+
+        .travel-navbar {
+            background: transparent !important;
+        }
+
+        .travel-navbar .navbar-item {
+            color: white !important;
+            font-size: 1.1rem;
+            margin-left: 1.5rem;
+        }
+
+        .travel-navbar .navbar-item:hover {
+            background: transparent !important;
+            color: #23d160 !important;
+        }
+
+        .hero-content {
+            min-height: calc(100vh - 80px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .discover-text {
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .main-title {
+            color: white !important;
+            font-size: 3.5rem !important;
+            font-weight: 700 !important;
+            margin-bottom: 1.5rem !important;
+        }
+
+        .explore-btn {
+            background: #0f803a !important;
+            color: white !important;
+            border: none !important;
+            border-radius: 10px;
+            font-weight: bold;
+            padding: 0.8rem 1.7rem;
+            transition: 0.3s;
+        }
+
+        .explore-btn:hover {
+            background: #188944 !important;
+            transform: translateY(-2px);
+        }
+
+        .social-icons {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #07983a;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 2.2rem !important;
+            }
+
+            .discover-text {
+                font-size: 1.3rem;
+            }
+
+            .travel-navbar .navbar-item {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="hero hero-travel is-fullheight">
+
+    <!-- NAVBAR -->
+    <nav class="navbar travel-navbar" role="navigation">
+        <div class="container is-fluid px-6">
+
+            <div class="navbar-brand">
+                <a class="navbar-item travel-logo" href="#">
+                    Travel
+                </a>
+            </div>
+
+            <div class="navbar-menu is-active">
+                <div class="navbar-end">
+
+                    <a class="navbar-item" href="#">
+                        Home
+                    </a>
+
+                    <a class="navbar-item" href="#">
+                        About
+                    </a>
+
+                    <a class="navbar-item" href="#">
+                        Discover
+                    </a>
+
+                    <a class="navbar-item" href="#">
+                        Place
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- HERO CONTENT -->
+    <div class="hero-body hero-content">
+
+        <div class="container">
+
+            <p class="discover-text">
+                Discover your place
+            </p>
+
+            <h1 class="title main-title">
+                Explore The Best Beautiful Beaches
+            </h1>
+
+            <a href="#" class="button explore-btn">
+                Explore
+            </a>
+
+
+            <!-- SOCIAL ICONS -->
+            <div class="social-icons">
+
+                <a href="#" aria-label="Twitter">
+                    𝕏
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    f
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    ◎
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MORE INFORMATION SECTION -->
+<section class="section">
+    <div class="container">
+        <div class="columns is-vcentered is-variable is-8">
+
+            <!-- RASMLAR -->
+            <div class="column is-6">
+                <div class="columns is-mobile is-variable is-2">
+
+                    <div class="column">
+                        <figure class="image">
+                           
+                            
+                        </figure>
+                    </div>
+
+                    <div class="column">
+                        <figure class="image">
+                            <img
+                                src="https://images.unsplash.com/photo-1505881502353-a1986add3762?auto=format&fit=crop&w=600&q=80"
+                                style="height: 410px; object-fit: cover; border-radius: 12px; margin-top: -40px;"
+                                alt="Beach resort"
+                            >
+                        </figure>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- MATN -->
+            <div class="column is-6">
+
+                <h2 class="title is-2 has-text-weight-bold">
+                    More information<br>
+                    about the best beaches
+                </h2>
+
+                <p class="subtitle is-5 has-text-grey mb-5">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit ut aliquam, purus sit amet luctus venenatis,
+                    lectus magna fringilla urna, otestate. Quae omnia in
+                    nostra sententia, pursuit
+                </p>
+
+                <a href="#" class="button is-success has-text-weight-bold"
+                   style="border-radius: 10px;">
+                    Explore noww
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- DISCOVER PLACES SECTION -->
+<section class="section">
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="has-text-centered mb-6">
+            <h2 class="title is-2 has-text-weight-bold">
+                Discover the most<br>
+                Attractive places
+            </h2>
+        </div>
+
+        <!-- CARDS -->
+        <div class="columns is-centered is-variable is-5">
+
+            <!-- PAKIS BEACH -->
+            <div class="column is-4">
+                <div class="place-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85"
+                        alt="Pakis Beach"
+                    >
+
+                    <div class="place-overlay">
+                        <h3 class="title is-4 has-text-white mb-1">
+                            Pakis beach
+                        </h3>
+
+                        <p class="is-size-5 has-text-white">
+                            Karawang, Indonesian
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- SULUBAN BEACH -->
+            <div class="column is-4">
+                <div class="place-card place-card-center">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=85"
+                        alt="Suluban Beach"
+                    >
+
+                    <div class="place-overlay">
+                        <h3 class="title is-4 has-text-white mb-1">
+                            Suluban beach
+                        </h3>
+
+                        <p class="is-size-5 has-text-white">
+                            Bali, Indonesian
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- KARIMUN JAVA -->
+            <div class="column is-4">
+                <div class="place-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=700&q=85"
+                        alt="Karimun Java"
+                    >
+
+                    <div class="place-overlay">
+                        <h3 class="title is-4 has-text-white mb-1">
+                            Karimun java
+                        </h3>
+
+                        <p class="is-size-5 has-text-white">
+                            Jawa Tengah, Indonesian
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<style>
+    .place-card {
+        position: relative;
+        height: 435px;
+        overflow: hidden;
+        background: #ddd;
+    }
+
+    .place-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    /* O'rtadagi rasm biroz pastroq */
+    .place-card-center {
+        height: 500px;
+        margin-top: -35px;
+    }
+
+    .place-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.05) 55%,
+            transparent
+        );
+    }
+
+    .place-overlay {
+        position: absolute;
+        z-index: 2;
+        left: 30px;
+        bottom: 32px;
+    }
+
+    .place-overlay h3 {
+        font-size: 1.8rem;
+    }
+
+    @media (max-width: 768px) {
+        .place-card,
+        .place-card-center {
+            height: 420px;
+            margin-top: 0;
+        }
+    }
+</style>
+
+<!-- EXPLORE BEAUTIFUL PLACE -->
+<section class="section">
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="has-text-centered mb-6">
+            <h2 class="title is-2 has-text-weight-bold">
+                Explore Beautiful Place
+            </h2>
+        </div>
+
+        <!-- CARDS -->
+        <div class="columns is-centered is-variable is-5">
+
+            <!-- DRINI BEACH -->
+            <div class="column is-4">
+                <div class="explore-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85"
+                        alt="Drini Beach"
+                    >
+
+                    <div class="explore-info">
+                        <h3 class="title is-4 mb-2">
+                            Drini beach
+                        </h3>
+
+                        <p class="has-text-grey">
+                            Yogyakarta, Indonesia
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- BARON BEACH -->
+            <div class="column is-4">
+                <div class="explore-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=85"
+                        alt="Baron Beach"
+                    >
+
+                    <div class="explore-info">
+                        <h3 class="title is-4 mb-2">
+                            Baron beach
+                        </h3>
+
+                        <p class="has-text-grey">
+                            Yogyakarta, Indonesia
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- TRISIK BEACH -->
+            <div class="column is-4">
+                <div class="explore-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=85"
+                        alt="Trisik Beach"
+                    >
+
+                    <div class="explore-info">
+                        <h3 class="title is-4 mb-2">
+                            Trisk beach
+                        </h3>
+
+                        <p class="has-text-grey">
+                            Yogyakarta, Indonesia
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<style>
+    .explore-card {
+        position: relative;
+        height: 465px;
+        overflow: hidden;
+        border-radius: 12px;
+    }
+
+    .explore-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .explore-info {
+        position: absolute;
+        left: 24px;
+        right: 24px;
+        bottom: 20px;
+        background: white;
+        border-radius: 14px;
+        padding: 16px 20px;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .explore-info h3 {
+        color: #222;
+        font-weight: 700;
+    }
+
+    .explore-info p {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    @media (max-width: 768px) {
+        .explore-card {
+            height: 430px;
+        }
+    }
+</style>
+
+<!-- CTA SECTION -->
+<section class="section">
+    <div class="container">
+
+        <div class="has-background-success has-text-centered p-6"
+             style="border-radius: 18px;">
+
+            <h2 class="title is-2 has-text-white">
+                Traveling and enjoy to explore
+            </h2>
+
+            <p class="is-size-5 has-text-white mb-5">
+                we have many beach to explore and<br>
+                promo special foryou
+            </p>
+
+            <a href="#" class="button is-white has-text-success"
+               style="border-radius: 10px; font-weight: 700;">
+                Join newletter
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer has-background-success">
+    <div class="content has-text-centered">
+
+        <p class="has-text-white has-text-weight-bold">
+            ©2026 Travel ' By Raulibal
+        </p>
+
+    </div>
+</footer>
+
+
+</body>
+</html>
